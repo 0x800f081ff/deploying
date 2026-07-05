@@ -1,0 +1,15 @@
+{
+  "name": "discord-voice-follow-bot",
+  "version": "1.0.0",
+  "description": "Discord selfbot that joins voice calls with a target user",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js-selfbot-v13": "^3.7.1"
+  },
+  "engines": {
+    "node": ">=20.18.0"
+  }
+}
