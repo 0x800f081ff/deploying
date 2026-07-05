@@ -1,0 +1,8 @@
+{
+  "token": "YOUR_DISCORD_USER_TOKEN",
+  "targetUserId": "TARGET_USER_ID_HERE",
+  "selfMute": true,
+  "selfDeaf": true,
+  "leaveWhenTargetLeaves": true,
+  "checkIntervalMs": 15000
+}
